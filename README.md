@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/Zikri167/makefun-one-egg-92906f22/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 [![reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/Zikri167/makefun-one-egg-92906f22/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 
-One egg, stretched legendary: a tall golden soufflé omelette with a glossy jammy yolk, draped over crispy potato hash with blistered cherry tomatoes and fresh herbs, steam rising in warm morning light. The whole plate is drawn procedurally by a single pure-Python program (standard library only, deterministic, offline) that writes the entry image as a PNG.
+The sun rises on one egg: a giant glossy sunny-side-up yolk breaks open and pours a river of gold across the plate, irrigating crispy hash-brown terraces, glistening cherry tomatoes and buttered toast soldiers in warm morning light. One egg, stretched into a whole legendary breakfast. The plate is drawn procedurally by a single pure-Python program (standard library only, deterministic, offline) that writes the entry image as a PNG.
 
 ## Run it
 
